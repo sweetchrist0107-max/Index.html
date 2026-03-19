@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sammknown | Video Editor</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:black;
+padding:20px;
+position:sticky;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1000px;
+margin:auto;
+}
+
+nav h2{
+color:#00ffd5;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+nav ul li a:hover{
+color:#00ffd5;
+}
+
+section{
+max-width:1000px;
+margin:auto;
+padding:70px 20px;
+}
+
+.hero{
+text-align:center;
+padding-top:120px;
+padding-bottom:120px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#00ffd5;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:#00ffd5;
+color:black;
+font-weight:bold;
+cursor:pointer;
+margin-top:20px;
+}
+
+.about{
+text-align:center;
+}
+
+.skills{
+text-align:center;
+}
+
+.skill-box{
+margin-top:20px;
+background:#222;
+padding:20px;
+border-radius:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+color:#00ffd5;
+text-decoration:none;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>Sammknown</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skill</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+
+<section id="home" class="hero">
+
+<h1>Hello, I'm <span>Sammknown</span></h1>
+
+<p>Professional Video Editor</p>
+
+<button onclick="showMessage()">Hire Me</button>
+
+<p id="msg"></p>
+
+</section>
+
+
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p style="margin-top:15px;">
+I'm a very good video editor and an undergraduate.  
+I specialize in editing creative and engaging videos for social media and digital content.
+</p>
+
+</section>
+
+
+<section id="skills" class="skills">
+
+<h2>My Skill</h2>
+
+<div class="skill-box">
+<p>🎬 Video Editing</p>
+</div>
+
+</section>
+
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<p style="margin-top:15px;">
+Phone: <strong>0708263212</strong>
+</p>
+
+<p style="margin-top:10px;">
+TikTok:  
+<a href="https://tiktok.com/@sammknown" target="_blank">
+tiktok.com/@sammknown
+</a>
+</p>
+
+</section>
+
+
+<footer>
+<p>© 2026 Sammknown | Video Editor</p>
+</footer>
+
+
+<script>
+
+function showMessage(){
+document.getElementById("msg").innerText="Thanks for checking my portfolio!";
+}
+
+</script>
+
+</body>
+</html>
